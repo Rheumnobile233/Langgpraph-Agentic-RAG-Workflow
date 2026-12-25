@@ -1,0 +1,17 @@
+# 本地环境变量文件
+.env
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 本项目里的虚拟环境目录和数据
+LangGraph/
+data/
+
+# 编辑器/系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
